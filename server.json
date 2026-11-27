@@ -3,12 +3,12 @@
   "name": "io.github.theluckystrike/silver-price-per-gram-mcp",
   "title": "Silver Price Per Gram MCP",
   "description": "Live silver price per gram by fineness and currency, junk silver coin value, gold silver ratio.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/theluckystrike/silver-price-per-gram-mcp",
     "source": "github"
   },
-  "websiteUrl": "https://goldgramprice.com",
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/silver-price-per-gram-mcp/",
   "remotes": [
     {
       "type": "streamable-http",
